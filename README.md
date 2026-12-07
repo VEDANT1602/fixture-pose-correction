@@ -12,7 +12,7 @@ Moving to 85.5 mm improved agreement at 25 of 32 stops against the robot referen
 
 `python study/verify.py` rebuilds the comparisons from the released errors using the standard library. The [study instructions](study/README.md) cover returning to the source images. The original fixture simulation remains at the root.
 
-Robot-camera measurement report by Vedant Thaker, Independent Researcher, Jeffersonville, Indiana, USA. Revised November 24, 2026. [Preparation record](study/PREPARATION.md)
+Robot-camera measurement report by Vedant Thaker. [Edition history](study/PREPARATION.md) · [Technical-report catalog](https://github.com/VEDANT1602/research-library/blob/main/CATALOG.md)
 
 [Paper (PDF)](manuscript.pdf) · [Editable text](manuscript.md) · [Methods and study files](study/README.md) · [Manuscript history](study/VERSION.md)
 
